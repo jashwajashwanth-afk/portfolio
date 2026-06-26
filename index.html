@@ -3,192 +3,256 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jashwanth Portfolio</title>
+<title>Jaswanth Sethuraman | AWS DevOps Portfolio</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', sans-serif;
-}
+<link rel="stylesheet" href="style.css">
 
-body {
-    background: #0f172a;
-    color: white;
-}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-/* NAVBAR */
-nav {
-    display: flex;
-    justify-content: space-between;
-    padding: 20px 50px;
-    background: rgba(255,255,255,0.05);
-    backdrop-filter: blur(10px);
-    position: sticky;
-    top: 0;
-}
+<script src="https://kit.fontawesome.com/4d8d4c58d3.js" crossorigin="anonymous"></script>
 
-nav h2 {
-    color: #38bdf8;
-}
-
-nav a {
-    color: white;
-    margin-left: 20px;
-    text-decoration: none;
-}
-
-/* HERO */
-.hero {
-    text-align: center;
-    padding: 100px 20px;
-}
-
-.hero h1 {
-    font-size: 50px;
-    color: #38bdf8;
-}
-
-.hero p {
-    margin-top: 10px;
-    font-size: 20px;
-    color: #cbd5e1;
-}
-
-/* BUTTON */
-.btn {
-    margin-top: 20px;
-    padding: 12px 25px;
-    background: #38bdf8;
-    border: none;
-    color: black;
-    font-weight: bold;
-    border-radius: 8px;
-    cursor: pointer;
-}
-
-/* SECTIONS */
-section {
-    padding: 60px 10%;
-}
-
-h2 {
-    color: #38bdf8;
-    margin-bottom: 20px;
-}
-
-/* SKILLS */
-.skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.skill {
-    background: #1e293b;
-    padding: 10px 20px;
-    border-radius: 10px;
-}
-
-/* PROJECTS */
-.project {
-    background: #1e293b;
-    padding: 20px;
-    margin-bottom: 15px;
-    border-radius: 10px;
-}
-
-/* CONTACT */
-.contact {
-    text-align: center;
-    background: #1e293b;
-    padding: 40px;
-    border-radius: 10px;
-}
-
-footer {
-    text-align: center;
-    padding: 20px;
-    color: #94a3b8;
-}
-</style>
 </head>
 
 <body>
 
-<!-- NAVBAR -->
+<header>
+
 <nav>
-    <h2>Jashwanth</h2>
-    <div>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </div>
+
+<h2>Jaswanth</h2>
+
+<ul>
+
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
 </nav>
 
-<!-- HERO -->
 <div class="hero">
-    <h1>Cloud & DevOps Engineer</h1>
-    <p>AWS | Docker | FastAPI | CI/CD | GitHub Actions</p>
-    <button class="btn">Download Resume</button>
+
+<h1>Hi, I'm <span>Jaswanth Sethuraman</span></h1>
+
+<h3>BCA Graduate | AWS Cloud & DevOps Enthusiast</h3>
+
+<p>
+Passionate about Cloud Computing, DevOps, Docker, CI/CD,
+AWS and Backend Development.
+</p>
+
+<a href="#projects" class="btn">View Projects</a>
+
 </div>
 
-<!-- ABOUT -->
+</header>
+
 <section id="about">
-    <h2>About Me</h2>
-    <p>
-        I am a BCA graduate passionate about cloud computing and DevOps practices.
-        I specialize in building scalable applications using AWS, Docker, and modern CI/CD pipelines.
-    </p>
+
+<h2>About Me</h2>
+
+<p>
+
+I'm a BCA graduate with hands-on experience in AWS Cloud,
+Docker, GitHub Actions, FastAPI, Python and SQL.
+
+I enjoy building cloud applications, automating deployments,
+and continuously learning DevOps technologies.
+
+My goal is to become a Cloud & DevOps Engineer.
+
+</p>
+
 </section>
 
-<!-- SKILLS -->
 <section id="skills">
-    <h2>Skills</h2>
-    <div class="skills">
-        <div class="skill">AWS (S3, EC2, Redshift)</div>
-        <div class="skill">Docker</div>
-        <div class="skill">CI/CD (GitHub Actions)</div>
-        <div class="skill">FastAPI</div>
-        <div class="skill">Linux</div>
-        <div class="skill">Git & GitHub</div>
-    </div>
+
+<h2>Technical Skills</h2>
+
+<div class="skills">
+
+<div>AWS</div>
+<div>Docker</div>
+<div>Python</div>
+<div>FastAPI</div>
+<div>Git</div>
+<div>GitHub</div>
+<div>CI/CD</div>
+<div>Linux</div>
+<div>SQL</div>
+<div>Amazon S3</div>
+<div>IAM</div>
+<div>EC2</div>
+<div>Redshift</div>
+<div>VPC</div>
+
+</div>
+
 </section>
 
-<!-- PROJECTS -->
 <section id="projects">
-    <h2>Projects</h2>
 
-    <div class="project">
-        <h3>CI/CD Pipeline with GitHub Actions</h3>
-        <p>Automated build, test, and deployment pipeline using Docker and FastAPI.</p>
-    </div>
+<h2>Projects</h2>
 
-    <div class="project">
-        <h3>AWS Cloud File Storage System</h3>
-        <p>Built a secure file storage system using AWS S3 and IAM policies.</p>
-    </div>
+<div class="cards">
 
-    <div class="project">
-        <h3>Dockerized Web Application</h3>
-        <p>Containerized FastAPI application for consistent deployment.</p>
-    </div>
+<div class="card">
+
+<h3>Cloud File Storage System</h3>
+
+<p>
+
+Built a cloud storage application using AWS S3 and IAM with
+secure file upload/download, access control, scalability and
+cost optimization.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>FastAPI CI/CD Pipeline</h3>
+
+<p>
+
+Developed REST APIs using FastAPI, automated testing with
+Pytest, Dockerized the application and deployed through
+GitHub Actions.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Amazon Redshift Data Warehouse</h3>
+
+<p>
+
+Created a centralized data warehouse using Amazon Redshift,
+ETL pipelines and SQL analytics for structured datasets.
+
+</p>
+
+</div>
+
+</div>
+
 </section>
 
-<!-- CONTACT -->
+<section>
+
+<h2>Internship / Practical Experience</h2>
+
+<div class="card">
+
+<h3>Node.js REST API with Docker</h3>
+
+<ul>
+
+<li>Built REST APIs using Node.js</li>
+
+<li>Containerized application using Docker</li>
+
+<li>Optimized Dockerfile</li>
+
+<li>Enabled volume mapping</li>
+
+<li>Portable deployment across environments</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="card">
+
+<h3>Bachelor of Computer Applications</h3>
+
+<p>SRM Institute</p>
+
+<p>2022 - 2025</p>
+
+</div>
+
+<div class="card">
+
+<h3>Higher Secondary</h3>
+
+<p>76%</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Certifications</h2>
+
+<div class="skills">
+
+<div>AWS Cloud Fundamentals</div>
+
+<div>Docker & GitHub Actions</div>
+
+<div>SQL for Data Analysis</div>
+
+</div>
+
+</section>
+
 <section id="contact">
-    <h2>Contact</h2>
-    <div class="contact">
-        <p>Email: jaswanthsethu@gmail.com</p>
-        <p>GitHub: github.com/yourusername</p>
-        <p>LinkedIn: linkedin.com/in/yourprofile</p>
-    </div>
+
+<h2>Contact Me</h2>
+
+<p>
+
+<i class="fa-solid fa-envelope"></i>
+
+jaswanthsethu@gmail.com
+
+</p>
+
+<p>
+
+<i class="fa-solid fa-phone"></i>
+
++91 9150191108
+
+</p>
+
+<p>
+
+<i class="fa-brands fa-github"></i>
+
+github.com/jashwajashwanth-afk
+
+</p>
+
+<p>
+
+<i class="fa-brands fa-linkedin"></i>
+
+linkedin.com/in/jashwanth-sethuraman
+
+</p>
+
 </section>
 
 <footer>
-    © 2026 Jashwanth | All Rights Reserved
+
+© 2026 Jaswanth Sethuraman | AWS DevOps Portfolio
+
 </footer>
 
 </body>
